@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome Digital Sanoj</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      text-align: center;
+      padding-bottom: 140px;
+    }
+
+    h1 {
+      padding: 20px 10px;
+      background: #111;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .icon {
+      font-size: 45px;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #ffd369;
+    }
+
+    .buttons {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+      z-index: 999;
+    }
+
+    .btn {
+      padding: 14px 24px;
+      font-size: 17px;
+      font-weight: bold;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: white;
+    }
+
+    .instagram {
+      background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    }
+
+    .youtube {
+      background: #ff0000;
+    }
+
+    .whatsapp {
+      background: #25d366;
+      color: #000;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Welcome Digital Sanoj</h1>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="icon">👥</div>
+      <h3>Instagram Followers</h3>
+      <div class="price">10K Followers – ₹300</div>
+    </div>
+
+    <div class="card">
+      <div class="icon">👁️</div>
+      <h3>Instagram Views</h3>
+      <div class="price">10K Views – ₹20</div>
+    </div>
+
+    <div class="card">
+      <div class="icon">❤️</div>
+      <h3>Instagram Likes</h3>
+      <div class="price">1K Likes – ₹20</div>
+    </div>
+
+    <div class="card">
+      <div class="icon">▶️</div>
+      <h3>YouTube Views</h3>
+      <div class="price">10K Views – ₹799</div>
+    </div>
+
+    <div class="card">
+      <div class="icon">📺</div>
+      <h3>YouTube Channel Promotion</h3>
+      <div class="price">₹999</div>
+    </div>
+
+    <div class="card">
+      <div class="icon">👀</div>
+      <h3>Facebook Views</h3>
+      <div class="price">10K Views – ₹60</div>
+    </div>
+
+    <div class="card">
+      <div class="icon">📘</div>
+      <h3>Facebook Followers</h3>
+      <div class="price">10K Followers – ₹399</div>
+    </div>
+
+  </div>
+
+  <div class="buttons">
+    <a class="btn instagram" href="https://www.instagram.com/sanoj_prajapati0001" target="_blank">📸 Instagram</a>
+    <a class="btn youtube" href="https://www.youtube.com/@digitalsanoj0001" target="_blank">▶️ YouTube</a>
+    <a class="btn whatsapp" href="https://wa.me/919580534536" target="_blank">📲 WhatsApp Order</a>
+  </div>
+
+</body>
+</html>
